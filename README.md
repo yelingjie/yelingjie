@@ -8,9 +8,9 @@
 
 ### [esp32-wifi-dap](https://github.com/yelingjie/esp32-wifi-dap)
 
-**ESP32 Wi-Fi 调试探针**：通过 SWD 调试 STM32，在浏览器中完成固件烧录、内存读取、RTT 日志查看和变量波形观察。无需额外串口线或采样电路，并提供本地 MCP 接入。
+**ESP32 Wi-Fi 无线调试探针**：用 ESP32 做 CMSIS-DAP 探针，通过 Wi-Fi 将 STM32 的 SWD 调试能力延伸到电脑浏览器，省去额外的 USB 调试器和串口线。在网页中即可烧录固件、读取内存、查看 RTT 日志和变量波形，并提供本地 MCP 接入。
 
-`ESP32` `STM32` `CMSIS-DAP` `SWD` `C`
+`Wi-Fi` `ESP32` `STM32` `CMSIS-DAP` `SWD` `C`
 
 ### [DDS_project](https://github.com/yelingjie/DDS_project)
 
